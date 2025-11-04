@@ -1,0 +1,5 @@
+@media print {
+body { font-family: Arial; }
+.receipt { width: 300px; }
+}
+.receipt{font-size:12px}

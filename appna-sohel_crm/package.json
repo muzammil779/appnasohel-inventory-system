@@ -1,0 +1,21 @@
+{
+"name": "appna-sohel",
+"version": "1.0.0",
+"description": "Retail Billing & Inventory — Appna Sohel",
+"main": "main.js",
+"scripts": {
+"start": "electron .",
+"pack-win": "electron-packager . AppnaSohel --platform=win32 --arch=x64 --out=build --overwrite",
+"build-installer": "electron-builder --windows"
+},
+"author": "Your Name",
+"license": "MIT",
+"devDependencies": {
+"electron": "^26.0.0",
+"electron-packager": "^17.1.0",
+"electron-builder": "^24.0.0"
+},
+"dependencies": {
+"better-sqlite3": "^8.8.0"
+}
+}
